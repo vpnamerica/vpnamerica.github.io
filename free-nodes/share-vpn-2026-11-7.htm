@@ -162,19 +162,14 @@ IPLC、IEPL中转，点对点专线连接。高速冲浪，科学上网不二选
     </div>
 <h4>FAQ</h4>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Hiddify Next 的多机场订阅如何整合？</h5></div>
+    <div class="panel-heading"><h5>Netch 的 UDP 转发如何配置？</h5></div>
     <div class="panel-body">
-        Hiddify Next 提供合并订阅功能，可将多个链接导入同一配置，自动去重并分类节点。用户可设置优先级与标签，方便快速选择不同提供商的线路，提升连接灵活性与冗余度。<hr />    </div>
+        Netch 可在客户端设置 UDP 转发开关，选择需要代理的 UDP 流量端口或应用。适用于游戏、语音或实时视频，确保这些应用在代理环境下低延迟且稳定。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Surfboard 支持规则分流功能吗？</h5></div>
+    <div class="panel-heading"><h5>Nekoray 的订阅更新机制如何运作？</h5></div>
     <div class="panel-body">
-        支持。Surfboard 可通过规则文件和策略组将不同类型流量分配到指定节点。保证网页浏览、视频和游戏走最优线路，提高访问速度和整体网络稳定性。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>如何更新 Clash 的订阅节点？</h5></div>
-    <div class="panel-body">
-        在 Clash 中更新订阅节点，只需在配置页面中点击“Update”或“Refresh”按钮即可。系统会重新下载订阅链接中的内容，自动替换旧节点。这样能确保用户随时获取最新可用节点，避免连接失败或延迟过高。<hr />    </div>
+        Nekoray 可以通过远程订阅 URL 自动下载最新节点和规则文件。用户可以设置更新频率，程序会定时检测并替换旧节点，保持配置最新状态。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Netch 无法代理游戏怎么办？</h5></div>
@@ -185,6 +180,16 @@ IPLC、IEPL中转，点对点专线连接。高速冲浪，科学上网不二选
     <div class="panel-heading"><h5>Shadowrocket 的测速功能如何优化节点选择？</h5></div>
     <div class="panel-body">
         Shadowrocket 可测量节点延迟和丢包率，并根据结果排序策略组节点。延迟低的节点会优先使用，保证网页浏览、视频和游戏的速度和稳定性，提高整体网络体验。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>如何更新 Clash 的订阅节点？</h5></div>
+    <div class="panel-body">
+        在 Clash 中更新订阅节点，只需在配置页面中点击“Update”或“Refresh”按钮即可。系统会重新下载订阅链接中的内容，自动替换旧节点。这样能确保用户随时获取最新可用节点，避免连接失败或延迟过高。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Hiddify Next 的多机场订阅如何整合？</h5></div>
+    <div class="panel-body">
+        Hiddify Next 提供合并订阅功能，可将多个链接导入同一配置，自动去重并分类节点。用户可设置优先级与标签，方便快速选择不同提供商的线路，提升连接灵活性与冗余度。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>V2Ray QUIC 传输适合什么网络环境？</h5></div>
@@ -202,14 +207,9 @@ IPLC、IEPL中转，点对点专线连接。高速冲浪，科学上网不二选
         Mihomo 是 Clash Meta 的继任版本，也被称为 Clash.Meta 的社区分支。它优化了性能，支持更多协议如 Hysteria2、TUIC 等，同时提供更灵活的规则匹配系统，是目前非常流行的分流代理核心。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Netch 的 UDP 转发如何配置？</h5></div>
+    <div class="panel-heading"><h5>Surfboard 支持规则分流功能吗？</h5></div>
     <div class="panel-body">
-        Netch 可在客户端设置 UDP 转发开关，选择需要代理的 UDP 流量端口或应用。适用于游戏、语音或实时视频，确保这些应用在代理环境下低延迟且稳定。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Nekoray 的订阅更新机制如何运作？</h5></div>
-    <div class="panel-body">
-        Nekoray 可以通过远程订阅 URL 自动下载最新节点和规则文件。用户可以设置更新频率，程序会定时检测并替换旧节点，保持配置最新状态。    </div>
+        支持。Surfboard 可通过规则文件和策略组将不同类型流量分配到指定节点。保证网页浏览、视频和游戏走最优线路，提高访问速度和整体网络稳定性。    </div>
 </div>
 <div class="panel panel-default mt-5">
     <div class="panel-heading">
@@ -257,16 +257,16 @@ IPLC、IEPL中转，点对点专线连接。高速冲浪，科学上网不二选
     </div>
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
-                        <li class="py-2"><a href="/free-nodes/2026-9-22-vpn-node.htm" title="VPN美国 | 9月22日18.7M/S|免费VPN/Shadowrocket节点/V2ray节点/Singbox节点/SSR节点/Clash节点/Trojan节点免费节点链接地址">VPN美国 | 9月22日18.7M/S|免费VPN/Shadowrocket节点/V2ray节点/Singbox节点/SSR节点/Clash节点/Trojan节点免费节点链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-6-vpn-proxy.htm" title="VPN美国 | 10月6日21.1M/S|免费VPN/Trojan节点/Singbox节点/V2ray节点/SSR节点/Clash节点/Shadowrocket节点免费节点链接地址">VPN美国 | 10月6日21.1M/S|免费VPN/Trojan节点/Singbox节点/V2ray节点/SSR节点/Clash节点/Shadowrocket节点免费节点链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-9-29.htm" title="VPN美国 | 9月29日22.5M/S|免费VPN/V2ray节点/Singbox节点/Clash节点/Shadowrocket节点/SSR节点/Trojan节点免费节点链接地址">VPN美国 | 9月29日22.5M/S|免费VPN/V2ray节点/Singbox节点/Clash节点/Shadowrocket节点/SSR节点/Trojan节点免费节点链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-10-11.htm" title="VPN美国 | 10月11日19.6M/S|免费VPN/SSR节点/Singbox节点/Trojan节点/Clash节点/V2ray节点/Shadowrocket节点免费节点链接地址">VPN美国 | 10月11日19.6M/S|免费VPN/SSR节点/Singbox节点/Trojan节点/Clash节点/V2ray节点/Shadowrocket节点免费节点链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-22-top-vpn-node.htm" title="VPN美国 | 10月22日18.1M/S|免费VPN/Clash节点/Singbox节点/V2ray节点/SSR节点/Trojan节点/Shadowrocket节点免费节点链接地址">VPN美国 | 10月22日18.1M/S|免费VPN/Clash节点/Singbox节点/V2ray节点/SSR节点/Trojan节点/Shadowrocket节点免费节点链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-30-vpn-proxy.htm" title="VPN美国 | 10月30日21.5M/S|免费VPN/Clash节点/Trojan节点/Singbox节点/Shadowrocket节点/V2ray节点/SSR节点免费节点链接地址">VPN美国 | 10月30日21.5M/S|免费VPN/Clash节点/Trojan节点/Singbox节点/Shadowrocket节点/V2ray节点/SSR节点免费节点链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-10-7.htm" title="VPN美国 | 10月7日18.4M/S|免费VPN/Singbox节点/Shadowrocket节点/V2ray节点/Trojan节点/SSR节点/Clash节点免费节点链接地址">VPN美国 | 10月7日18.4M/S|免费VPN/Singbox节点/Shadowrocket节点/V2ray节点/Trojan节点/SSR节点/Clash节点免费节点链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-vpn-2026-10-29.htm" title="VPN美国 | 10月29日18.9M/S|免费VPN/Trojan节点/Shadowrocket节点/SSR节点/Singbox节点/V2ray节点/Clash节点免费节点链接地址">VPN美国 | 10月29日18.9M/S|免费VPN/Trojan节点/Shadowrocket节点/SSR节点/Singbox节点/V2ray节点/Clash节点免费节点链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-vpn-2026-10-31.htm" title="VPN美国 | 10月31日21.5M/S|免费VPN/Clash节点/Trojan节点/Singbox节点/SSR节点/Shadowrocket节点/V2ray节点免费节点链接地址">VPN美国 | 10月31日21.5M/S|免费VPN/Clash节点/Trojan节点/Singbox节点/SSR节点/Shadowrocket节点/V2ray节点免费节点链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-28-vpn-proxy.htm" title="VPN美国 | 10月28日21.2M/S|免费VPN/SSR节点/Shadowrocket节点/Trojan节点/Singbox节点/V2ray节点/Clash节点免费节点链接地址">VPN美国 | 10月28日21.2M/S|免费VPN/SSR节点/Shadowrocket节点/Trojan节点/Singbox节点/V2ray节点/Clash节点免费节点链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-10-vpn-proxy.htm" title="VPN美国 | 11月10日22M/S|免费VPN/SSR节点/Clash节点/Shadowrocket节点/Singbox节点/V2ray节点/Trojan节点免费节点链接地址">VPN美国 | 11月10日22M/S|免费VPN/SSR节点/Clash节点/Shadowrocket节点/Singbox节点/V2ray节点/Trojan节点免费节点链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-10-16-top-vpn-node.htm" title="VPN美国 | 10月16日20.4M/S|免费VPN/Clash节点/SSR节点/Singbox节点/Trojan节点/Shadowrocket节点/V2ray节点免费节点链接地址">VPN美国 | 10月16日20.4M/S|免费VPN/Clash节点/SSR节点/Singbox节点/Trojan节点/Shadowrocket节点/V2ray节点免费节点链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/share-vpn-2026-11-7.htm" title="VPN美国 | 11月7日23M/S|免费VPN/Singbox节点/SSR节点/Clash节点/V2ray节点/Shadowrocket节点/Trojan节点免费节点链接地址">VPN美国 | 11月7日23M/S|免费VPN/Singbox节点/SSR节点/Clash节点/V2ray节点/Shadowrocket节点/Trojan节点免费节点链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/mianfei-vpn-2026-11-13.htm" title="VPN美国 | 11月13日18.4M/S|免费VPN/Shadowrocket节点/V2ray节点/Clash节点/SSR节点/Singbox节点/Trojan节点免费节点链接地址">VPN美国 | 11月13日18.4M/S|免费VPN/Shadowrocket节点/V2ray节点/Clash节点/SSR节点/Singbox节点/Trojan节点免费节点链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/share-vpn-2026-10-23.htm" title="VPN美国 | 10月23日18.3M/S|免费VPN/Shadowrocket节点/SSR节点/Trojan节点/V2ray节点/Clash节点/Singbox节点免费节点链接地址">VPN美国 | 10月23日18.3M/S|免费VPN/Shadowrocket节点/SSR节点/Trojan节点/V2ray节点/Clash节点/Singbox节点免费节点链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-10-14-vpn-proxy.htm" title="VPN美国 | 10月14日18.6M/S|免费VPN/Singbox节点/SSR节点/Trojan节点/Shadowrocket节点/V2ray节点/Clash节点免费节点链接地址">VPN美国 | 10月14日18.6M/S|免费VPN/Singbox节点/SSR节点/Trojan节点/Shadowrocket节点/V2ray节点/Clash节点免费节点链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-10-24-top-vpn-node.htm" title="VPN美国 | 10月24日21.6M/S|免费VPN/SSR节点/Shadowrocket节点/Clash节点/Singbox节点/Trojan节点/V2ray节点免费节点链接地址">VPN美国 | 10月24日21.6M/S|免费VPN/SSR节点/Shadowrocket节点/Clash节点/Singbox节点/Trojan节点/V2ray节点免费节点链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-6-free-node-subscribe.htm" title="VPN美国 | 11月6日22.3M/S|免费VPN/Trojan节点/SSR节点/V2ray节点/Singbox节点/Shadowrocket节点/Clash节点免费节点链接地址">VPN美国 | 11月6日22.3M/S|免费VPN/Trojan节点/SSR节点/V2ray节点/Singbox节点/Shadowrocket节点/Clash节点免费节点链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-2-vpn-node.htm" title="VPN美国 | 11月2日21.1M/S|免费VPN/V2ray节点/Trojan节点/SSR节点/Singbox节点/Clash节点/Shadowrocket节点免费节点链接地址">VPN美国 | 11月2日21.1M/S|免费VPN/V2ray节点/Trojan节点/SSR节点/Singbox节点/Clash节点/Shadowrocket节点免费节点链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-10-26-vpn-proxy.htm" title="VPN美国 | 10月26日18.6M/S|免费VPN/Clash节点/SSR节点/Singbox节点/Trojan节点/V2ray节点/Shadowrocket节点免费节点链接地址">VPN美国 | 10月26日18.6M/S|免费VPN/Clash节点/SSR节点/Singbox节点/Trojan节点/V2ray节点/Shadowrocket节点免费节点链接地址</a><hr /></li>
                     </ul>
     </div>
 </div>
@@ -278,13 +278,10 @@ IPLC、IEPL中转，点对点专线连接。高速冲浪，科学上网不二选
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">8</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
+                <h4><span class="badge" style="float: right;">15</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
             </li>
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">30</span> <a href="/date/2026-10/" title="2026-10 归档">2026-10</a></h4>
-            </li>
-                        <li class="py-2">
-                <h4><span class="badge" style="float: right;">29</span> <a href="/date/2026-09/" title="2026-09 归档">2026-09</a></h4>
+                <h4><span class="badge" style="float: right;">21</span> <a href="/date/2026-10/" title="2026-10 归档">2026-10</a></h4>
             </li>
                     </ul>
     </div>
